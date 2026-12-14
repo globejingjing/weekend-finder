@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-07T09:09:37Z",
+  "updated": "2026-12-14T09:05:35Z",
   "app": 8,
   "notices": [
     {
       "style": "alert",
-      "html": "<b>Pick-your-own is still over for the season</b> at all six farms we track. A few may have Christmas trees, wreaths, or holiday hayrides out instead, so call ahead before you drive out, hours and offerings vary farm to farm this time of year."
+      "html": "<b>Pick-your-own is still done for the season</b> at all six farms we track. Christmas trees, wreaths, and holiday hayrides are the main draw now, and hours vary a lot farm to farm this close to Christmas, so call ahead before you drive out."
     },
     {
       "style": "book",
-      "html": "<b>Polar Express runs this weekend,</b> Dec 11 to 13, at Phillipsburg (Delaware River Railroad), with more dates through Dec 20, and on select dates through Dec 30 at Whippany (Morristown &amp; Erie). Book ahead, these sell out: 877trainride.com or whippanythepolarexpressride.com."
+      "html": "<b>This is the last weekend for the Polar Express in Phillipsburg,</b> Dec 18 to 20 (Delaware River Railroad Excursions). These sell out: 877trainride.com or 877-872-4674. The Whippany version (Morristown &amp; Erie Railway) keeps running select dates through Dec 30."
     }
   ],
   "blurbs": {
-    "terhune": "This weekend: apple picking is done for the season, but Terhune usually runs its Winter Wonderland in the barn through early to mid December, with Christmas tree and wreath sales and weekend Santa visits in past years. We could not confirm exact 2026 hours or whether trees are still out this particular weekend, so call 609-924-2310 or check terhuneorchards.com before you drive out.",
-    "leeturkey": "This weekend: the farm stand should be back to normal hours now that the Thanksgiving rush has passed, and we found nothing pointing to special December hours or events there. Call 609-448-0629 before driving over to check what's in stock and current hours.",
-    "vonthun": "This weekend: the fall festival and corn maze have wrapped, and Christmas trees are typically out from Thanksgiving through Christmas Eve, though hours for the season vary by source. Call 732-329-8656 to confirm tree availability and today's hours before heading over.",
-    "emerys": "This weekend: berries, the corn maze, and hayrides are all done for the season, and we found no sign Emery's sells Christmas trees. Call the picking hotline at 609-758-8514 or check emerysfarm.com to confirm whether the farm is even open this weekend.",
-    "battleview": "This weekend: still no apple picking, the spring freeze wiped out the whole crop this year. The country store is normally open with cider donuts, but we found nothing suggesting Battleview sells Christmas trees, so don't count on that. Call 732-462-0756 to confirm hours before you go.",
-    "johnsons": "This weekend: the Harvest Festival and corn maze have wrapped, and Johnson's has a history of running holiday hayrides with lights plus Christmas tree sales through December, though we couldn't confirm exact 2026 dates. Call 609-654-8643 or check johnsonsfarm.com to see what's running this particular weekend."
+    "terhune": "This weekend: Terhune's Winter Wonderland in the barn has featured Christmas trees, wreaths, and a holiday market in past years, with fire pits, hot chocolate, and s'mores kits, but we couldn't confirm exact 2026 December dates or hours. Call 609-924-2310 or check terhuneorchards.com before you drive out.",
+    "leeturkey": "This weekend: the farm stand should be running regular hours well past the Thanksgiving turkey rush, and we found nothing pointing to special December activities this particular weekend. Call 609-448-0629 to confirm hours and what's in stock before heading over.",
+    "vonthun": "This weekend: the fall festival and corn maze are long done, and Christmas trees are typically out through Christmas Eve in past seasons, though we couldn't confirm 2026 specifics for this particular weekend. Call 732-329-8656 to check tree availability and today's hours.",
+    "emerys": "This weekend: berry picking and fall activities are done for the season, and standard hours have run 9am to 6pm daily, though winter hours can differ. Call 609-758-8514 or check emerysfarm.com to confirm whether the farm is even open this weekend.",
+    "battleview": "This weekend: the Country Store is open daily except Tuesdays with cider donuts, but we found no sign of Christmas trees there this season. Call 732-462-0756 to confirm today's hours before you go.",
+    "johnsons": "This weekend: Johnson's has a history of running a holiday light show hayride around the lake plus Christmas tree and wreath sales through December, with Santa visits and s'mores by the fire pits in past years, but we couldn't confirm exact 2026 dates or prices. Call 609-654-8643 or check johnsonsfarm.com before you go."
   },
   "deals": {
     "sixflags": [
       {
-        "label": "Military and First Responder discount tickets",
-        "url": "https://www.sixflags.com/greatadventure/special-offers"
+        "label": "Online military discount tickets from about $35 (gate price around $90), ID.me verification required",
+        "url": "https://www.sixflags.com/greatadventure/military-discounts"
       }
     ],
     "iplay": [
@@ -58,62 +58,73 @@
     ],
     "diggerland": []
   },
-  "dealsChecked": "Dec 7, 2026",
+  "dealsChecked": "Dec 14, 2026",
   "events": [
+    {
+      "day": "Sat and Sun",
+      "title": "Polar Express Train Ride",
+      "time": "departures at 2, 4, 6, and 8pm, check 877trainride.com for today's slots",
+      "place": "Delaware River Railroad Excursions, Phillipsburg",
+      "drive": 60,
+      "url": "https://877trainride.com",
+      "note": "This is the last weekend of the 2026 season. Tickets often sell out, book now at 877trainride.com or call 877-872-4674. Price wasn't confirmed this week, check the site before buying.",
+      "emoji": "🚂",
+      "desc": "A nighttime train ride reenacting the classic story, with hot cocoa and a visit from Santa, departing from Phillipsburg."
+    },
+    {
+      "day": "Sat and Sun",
+      "title": "A Christmas Carol",
+      "time": "Sat 1pm and 5:30pm, Sunday showtime at mccarter.org",
+      "place": "McCarter Theatre, Princeton",
+      "drive": 15,
+      "url": "https://www.mccarter.org/achristmascarol",
+      "note": "Running through Dec 27. Tickets likely $40 to $90 or more and this show tends to sell out, so buy ahead. Call 609-258-2787 to confirm Sunday's time.",
+      "emoji": "🎭",
+      "desc": "McCarter's annual staging of the Dickens classic, well suited to kids 8 to 11."
+    },
     {
       "day": "Sat and Sun",
       "title": "Festival of Trees",
       "time": "10am to 4pm, Wed to Sun",
       "place": "Morven Museum & Garden, Princeton",
       "drive": 10,
+      "url": "https://morven.org/fy26/festivaloftrees",
+      "note": "Confirmed running through Jan 10, 2027, its 21st season. Included with regular admission around $15 for adults, call 609-924-8144 to confirm child pricing and today's hours.",
       "emoji": "🎄",
-      "desc": "Dozens of uniquely decorated Christmas trees and mantels fill the historic mansion for its 21st annual display, running through Jan 10.",
-      "note": "Confirmed running through Jan 10, 2027. Included with regular admission, around $15 for adults, call 609-924-8144 or check morven.org to confirm child pricing and today's hours.",
-      "url": "https://morven.org/fy26/festivaloftrees"
+      "desc": "Dozens of uniquely decorated Christmas trees fill the historic mansion for its annual holiday display."
     },
     {
-      "day": "Sat and Sun",
-      "title": "A Christmas Carol",
-      "time": "check mccarter.org for today's showtime",
-      "place": "McCarter Theatre, Princeton",
-      "drive": 15,
-      "emoji": "🎭",
-      "desc": "McCarter's annual staging of the Dickens classic runs the whole holiday season and suits kids 8 to 11 well.",
-      "note": "Confirmed running Dec 8 to 27, but the exact Saturday or Sunday showtime wasn't confirmed, call 609-258-2787 or check mccarter.org/achristmascarol first. Tickets likely $40 to $90 or more, and this show tends to sell out, so buy ahead.",
-      "url": "https://www.mccarter.org/achristmascarol"
-    },
-    {
-      "day": "Sat and Sun",
-      "title": "Holiday Strolling Entertainment and Santa",
-      "time": "early to mid afternoon, check palmersquare.com",
+      "day": "Sat Dec 19",
+      "title": "Santa's Helpers Walking Tour",
+      "time": "midday, check palmersquare.com for today's schedule",
       "place": "Palmer Square, Princeton",
       "drive": 10,
+      "url": "https://palmersquare.com/holiday-happenings",
+      "note": "Free. Exact time window wasn't confirmed this week, call or check palmersquare.com. Pair it with the Winter Wonderland display on Hulfish Street behind the Nassau Inn.",
       "emoji": "🎅",
-      "desc": "Free carolers, strolling entertainers, and Santa visits around the square every weekend through Dec 24.",
-      "note": "Free. Exact time window wasn't confirmed this week, call or check palmersquare.com for today's schedule. Pair it with the Winter Wonderland display on Hulfish Street behind the Nassau Inn.",
-      "url": "https://palmersquare.com/holiday-happenings"
-    },
-    {
-      "day": "Sat Dec 12",
-      "title": "Winter Fest at Historic Smithville Park",
-      "time": "12pm to 5pm, tree lighting at 4:30pm",
-      "place": "Historic Smithville Park, Eastampton",
-      "drive": 40,
-      "emoji": "⛄",
-      "desc": "A free holiday festival in a Victorian-era historic village with a costumed Santa, a holiday marketplace, and an afternoon tree lighting.",
-      "note": "This date comes from secondary roundups, not the county's own calendar, and has shifted a few days in past years, so call Burlington County Parks at 609-265-5858 to confirm before driving out. Free admission.",
-      "url": "https://co.burlington.nj.us/948/Historic-Smithville-Park"
+      "desc": "A free Santa's-helpers walking tour plus strolling holiday entertainers around the square."
     },
     {
       "day": "Sat and Sun",
-      "title": "Gingerbread Display",
-      "time": "Sat 10am to 8:30pm, Sun 11am to 6:30pm",
-      "place": "Peddler's Village, Lahaska PA",
-      "drive": 55,
-      "emoji": "🍬",
-      "desc": "A whimsical village-wide display of competition gingerbread houses, from cottages to famous landmarks, spread through the shops and walkways.",
-      "note": "Free, confirmed running through Jan 9. It's a bit of a drive, so worth combining with lunch or shopping. Dress warm, most of the display is outdoors.",
-      "url": "https://peddlersvillage.com/event/gingerbread-display-2"
+      "title": "Artist Winter Village",
+      "time": "roughly 10am to 6pm, Thu to Sun",
+      "place": "Hinds Plaza, Princeton",
+      "drive": 10,
+      "url": "https://artscouncilofprinceton.org/venue/hinds-plaza",
+      "note": "Free, outdoor pop-up market of artist chalets next to Princeton Public Library. 2026 end date wasn't confirmed, call the Arts Council of Princeton or check artscouncilofprinceton.org before you go.",
+      "emoji": "🎨",
+      "desc": "A free pop-up holiday market of artist chalets right next to Princeton Public Library."
+    },
+    {
+      "day": "Sat and Sun",
+      "title": "Drive-Thru Holiday Light Show",
+      "time": "evenings, check diggerlandusa.com for hours",
+      "place": "Diggerland USA, West Berlin",
+      "drive": 70,
+      "url": "https://www.diggerlandusa.com/holiday-light-show/",
+      "note": "Running into early January. About $37.99 per carload online, more at the gate, buy ahead online. A longer drive, worth combining with an early dinner.",
+      "emoji": "✨",
+      "desc": "A 1.5 mile drive-thru route with over 2 million lights through the construction-themed park."
     }
   ],
   "extraPlaces": []
