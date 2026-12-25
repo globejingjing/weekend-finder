@@ -36,21 +36,7 @@ body{background:var(--paper);color:var(--ink);
 h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;
   font-size:clamp(30px,7vw,44px);line-height:1.02;margin:0;letter-spacing:-.02em}
 .hero-sub{margin:10px 0 0;font-size:14px;opacity:.85;max-width:46ch;line-height:1.5}
-.banner{margin:16px 0 0;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
-  border-radius:14px;padding:12px 14px}
-.banner h3{margin:0 0 6px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;opacity:.85}
-.banner ul{margin:0;padding-left:16px;font-size:13.5px;line-height:1.6}
-.banner a{color:#fff;text-decoration:underline;text-underline-offset:2px}
 
-.pick{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
-  padding:18px;box-shadow:0 10px 30px rgba(18,33,31,.09)}
-.pick-tag{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;
-  color:var(--accent);background:rgba(15,107,92,.09);padding:5px 9px;border-radius:99px}
-.pick h2{font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:24px;margin:10px 0 4px;
-  letter-spacing:-.01em;line-height:1.15}
-.pick .why{font-size:14px;color:var(--ink-soft);line-height:1.55;margin:6px 0 12px}
-.pick-meta{font-size:12.5px;color:var(--ink-soft);display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
-.pick-next{font-size:11.5px;color:var(--ink-soft);opacity:.85;margin:12px 0 0;border-top:1px solid var(--line);padding-top:10px}
 
 /* local happening-now strip */
 .local{margin:22px 0 0;border:1px solid rgba(31,95,138,.28);background:rgba(31,95,138,.05);
@@ -76,7 +62,7 @@ h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;
 .chip{font:inherit;font-size:13px;font-weight:500;border:1px solid var(--line);background:var(--card);
   color:var(--ink);padding:8px 13px;border-radius:99px;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
 .chip:hover{border-color:#c9c6bb}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .chip.c-free[aria-pressed="true"]{background:var(--free);border-color:var(--free)}
 .chip.c-pass[aria-pressed="true"]{background:var(--pass);border-color:var(--pass)}
 .chip.c-paid[aria-pressed="true"]{background:var(--paid);border-color:var(--paid)}
@@ -84,8 +70,8 @@ h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;
 .chip:focus-visible,.btn:focus-visible,.icon:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .actions{display:flex;gap:8px;margin:16px 0 4px;flex-wrap:wrap}
 .btn{font:inherit;font-size:13.5px;font-weight:600;border-radius:11px;padding:10px 16px;
-  cursor:pointer;border:1px solid var(--ink);background:var(--ink);color:#fff}
-.btn.ghost{background:transparent;color:var(--ink)}
+  cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
 .count{font-size:12.5px;color:var(--ink-soft);margin:14px 0 10px}
 
 .grid{display:grid;gap:12px;grid-template-columns:1fr}
@@ -103,7 +89,7 @@ h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;
 .tag.t-pass{background:rgba(122,63,168,.11);color:var(--pass)}
 .tag.t-paid{background:rgba(138,106,31,.12);color:var(--paid)}
 .tag.t-local{background:rgba(31,95,138,.11);color:var(--local)}
-.tag.t-visit{background:var(--ink);color:#fff}
+.tag.t-visit{background:var(--accent);color:#fff}
 .blurb{font-size:13.5px;color:var(--ink-soft);line-height:1.55;margin:10px 0 0}
 .meta{font-size:12.5px;color:var(--ink-soft);margin:10px 0 0;line-height:1.5}
 .box{margin:11px 0 0;padding:10px 11px;border-radius:11px;font-size:12.5px;line-height:1.5}
@@ -117,7 +103,7 @@ h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;
 .card-foot a.site:hover{text-decoration:underline}
 .icon{font:inherit;font-size:15px;line-height:1;border:1px solid var(--line);background:transparent;
   border-radius:9px;height:32px;min-width:36px;padding:0 9px;cursor:pointer;white-space:nowrap}
-.icon[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.icon[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 .icon.went{font-size:12px;font-weight:600}
 .empty{border:1px dashed var(--line);border-radius:var(--radius);padding:26px 18px;text-align:center;
   color:var(--ink-soft);font-size:14px;line-height:1.6}
@@ -135,8 +121,6 @@ h1{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;
 @keyframes paneIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 .hero .wrap{animation:heroIn .5s ease both}
 @keyframes heroIn{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
-.pick{animation:popIn .45s cubic-bezier(.34,1.4,.64,1) both;animation-delay:.08s}
-@keyframes popIn{from{opacity:0;transform:scale(.96) translateY(12px)}to{opacity:1;transform:none}}
 .story{animation:storyIn .45s ease both}
 @keyframes storyIn{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
 .wxchips .wx{animation:rise .4s ease both}
@@ -163,7 +147,9 @@ footer a{color:var(--accent)}
 .wx .emoji{font-size:17px;line-height:1}
 .wx b{font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:14.5px}
 .wx .pop{color:var(--ink-soft);font-size:11px}
-.wxhint{font-size:12.5px;color:var(--ink-soft)}
+.wxchips .wx{flex:1;justify-content:center;gap:5px;padding:7px 6px;white-space:nowrap}
+.wxchips .wx b{font-size:13px}
+.wxhint{flex-basis:100%;font-size:12.5px;color:var(--ink-soft)}
 
 /* happening this weekend: photo story cards */
 .events{margin:22px 0 0}
@@ -186,7 +172,7 @@ footer a{color:var(--accent)}
 
 /* weekend plan */
 .planbar{position:fixed;bottom:calc(78px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:50;
-  background:var(--ink);color:#fff;border:none;border-radius:99px;padding:11px 20px;
+  background:var(--accent);color:#fff;border:none;border-radius:99px;padding:11px 20px;
   font:inherit;font-size:14px;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.35);cursor:pointer;display:none}
 .sheetveil{position:fixed;inset:0;z-index:59;background:rgba(18,33,31,.4);display:none}
 .plansheet{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);
@@ -205,6 +191,46 @@ footer a{color:var(--accent)}
 .sheetbtns button{flex:1;font:inherit;font-weight:600;font-size:13.5px;border-radius:11px;padding:11px 6px;cursor:pointer;border:1px solid var(--line);background:#fff;color:var(--ink)}
 .sheetbtns .primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .tag.t-new{background:var(--accent);color:#fff}
+
+/* ---- three picks ---- */
+.free{margin:16px 0 0}
+.free p{margin:0 0 8px;font-size:13.5px;font-weight:600}
+.free .chips{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+.free .chip{padding:9px 2px;min-height:44px;text-align:center;font-size:13px;line-height:1.2}
+.three{margin-top:16px;display:grid;gap:14px}
+.p3{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:0 6px 20px rgba(18,33,31,.06)}
+.p3.lead3{border-color:rgba(15,107,92,.35);box-shadow:0 10px 30px rgba(15,107,92,.13)}
+.p3 .top{display:flex;align-items:flex-start;gap:12px}
+.p3 .top>div{flex:1;min-width:0}
+.p3 .em{font-size:34px;line-height:1}
+.p3 .role{font-size:12.5px;font-weight:700;color:var(--accent)}
+.p3 h2{font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:21px;line-height:1.15;margin:3px 0 0;letter-spacing:-.01em}
+.p3.lead3 h2{font-size:25px}
+.p3 .when{font-size:14px;font-weight:600;margin:10px 0 0;line-height:1.45}
+.p3 .where{font-size:13px;color:var(--ink-soft);margin:2px 0 0;line-height:1.45}
+.p3 .why{font-size:14.5px;line-height:1.5;margin:10px 0 0}
+.p3 .watch{font-size:13px;line-height:1.5;color:#6b5413;margin:8px 0 0}
+.p3 .links{display:flex;gap:18px;margin:6px 0 0}
+.p3 .links a{font-size:13.5px;font-weight:600;color:var(--accent);padding:9px 0}
+.p3 .acts{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:7px;margin-top:6px}
+.p3 .acts button{font:inherit;font-size:13px;font-weight:600;min-height:44px;border-radius:11px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;padding:0 4px;white-space:nowrap}
+.p3 .acts .go{background:var(--accent);border-color:var(--accent);color:#fff}
+.p3 .acts button:active{transform:scale(.97)}
+.p3 .acts button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.p3 .acts.two{grid-template-columns:1.4fr 1fr 1fr}
+.p3.swap{animation:rise .28s ease both}
+.none3{border:1px dashed #cfccc0;border-radius:var(--radius);padding:24px 18px;text-align:center;font-size:14.5px;line-height:1.6;color:var(--ink-soft)}
+.none3 b{color:var(--ink)}
+.none3 .btn{margin-top:12px}
+.toast{position:fixed;left:16px;right:16px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:56;max-width:420px;margin:0 auto;background:#20403a;color:#fff;border-radius:14px;padding:6px 8px 6px 16px;display:none;align-items:center;gap:10px;font-size:13.5px;box-shadow:0 10px 28px rgba(0,0,0,.25)}
+.toast span{flex:1}
+.toast button{font:inherit;font-weight:700;color:#fff;background:rgba(255,255,255,.16);border:0;border-radius:10px;min-height:44px;padding:0 16px;cursor:pointer}
+.hiddenrow{font-size:13px;color:var(--ink-soft);margin:14px 0 0}
+.hiddenrow button{font:inherit;font-weight:700;color:var(--accent);background:none;border:0;padding:10px 4px;cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.bookbox{margin:18px 0 0;border:1px solid var(--line);background:var(--card);border-radius:var(--radius);padding:14px 16px}
+.bookbox h3{margin:0 0 6px;font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:17px}
+.bookbox ul{margin:0;padding-left:18px;font-size:13.5px;line-height:1.7}
+.bookbox a{color:var(--accent)}
 </style>
 </head>
 <body>
@@ -214,7 +240,6 @@ footer a{color:var(--accent)}
     <p class="eyebrow" id="eyebrow">Loading</p>
     <h1 id="headline">Weekend Finder</h1>
     <p class="hero-sub" id="herosub"></p>
-    <div class="banner"><h3>Book ahead</h3><ul id="bookNow"></ul></div>
   </div>
 </header>
 
@@ -228,10 +253,11 @@ footer a{color:var(--accent)}
   <div class="wxchips" id="wxchips" style="display:none"></div>
   <div class="tabpane on" id="paneWeekend" role="tabpanel">
   <div class="stalenote" id="staleNote"></div>
-  <div class="notices" id="notices"></div>
-  <section class="pick" id="pick" aria-live="polite"></section>
-  <section class="events" id="events" style="display:none"></section>
-  <section class="local" id="localBox"></section>
+  <section class="free" aria-label="When are you free?">
+    <p>When are you free?</p>
+    <div class="chips" id="freeChips"></div>
+  </section>
+  <section class="three" id="three" aria-live="polite"></section>
   </div>
 
   <div class="tabpane" id="paneExplore" role="tabpanel">
@@ -248,13 +274,20 @@ footer a{color:var(--accent)}
 
   <p class="count" id="count"></p>
   <div class="grid" id="grid"></div>
-  </div>
-
+  <p class="hiddenrow" id="hiddenRow"></p>
+  <section class="events" id="events" style="display:none"></section>
+  <section class="local" id="localBox"></section>
+  <div class="bookbox"><h3>Book ahead</h3><ul id="bookNow"></ul></div>
+  <div class="notices" id="notices"></div>
   <footer>
     Drive times are approximate from Princeton Junction. Museum passes are Mercer County Library System, free with a West Windsor Branch card.
     Deal prices were checked <span id="dealStamp"></span> and change constantly, so open the link before you count on it.
   </footer>
+  </div>
+
 </main>
+
+<div class="toast" id="toast" role="status"><span id="toastMsg"></span><button id="toastUndo">Undo</button></div>
 
 <nav class="bottomnav" role="tablist">
   <button id="tabBtnWeekend" role="tab" aria-selected="true"><span class="ic">🎪</span><span class="lbl">This weekend</span></button>
@@ -619,7 +652,7 @@ function fmtWhen(d){
 }
 
 /* ===================== fresh weekly content (weekly.json) ===================== */
-const APP_VERSION = 5;
+const APP_VERSION = 9;
 let WEEKLY = null; // {updated, app, notices, blurbs, deals, dealsChecked, events, extraPlaces}
 
 function upcomingWeekendLabel(){
@@ -637,7 +670,7 @@ const dealsFor = p => (WEEKLY && WEEKLY.deals && WEEKLY.deals[p.id]) || p.deals;
 const dealStampText = () => (WEEKLY && WEEKLY.dealsChecked) || DEAL_CHECKED;
 
 function applyWeekly(){
-  document.getElementById("stamp").textContent = `Picks for the weekend of ${upcomingWeekendLabel()}`;
+  document.getElementById("stamp").textContent = WEEKLY ? `Checked ${new Date(WEEKLY.updated).toLocaleDateString("en-US",{month:"short",day:"numeric"})}` : "Offline";
   const staleEl=document.getElementById("staleNote");
   if(!WEEKLY){
     staleEl.style.display="block";
@@ -653,7 +686,7 @@ function applyWeekly(){
     `<div class="note ${n.style==="alert"?"note-alert":"note-book"}">${n.html}</div>`).join("");
   dealStamp.textContent=dealStampText();
   renderEvents();
-  renderPick();renderLocal();render();
+  renderThree();renderLocal();render();
 }
 async function refreshWeekly(manual){
   const msg=document.getElementById("updateMsg"), btn=document.getElementById("updateBtn");
@@ -770,12 +803,12 @@ async function refreshWeather(){
 function renderWeather(){
   const box=document.getElementById("wxchips");
   if(!WX){ box.style.display="none"; return; }
-  const chipw=(l,d)=>`<span class="wx"><span class="emoji">${WX_EMOJI(d.code)}</span>${l} <b>${d.hi}°</b><span class="pop">${d.pop}% rain</span></span>`;
+  const chipw=(l,d)=>`<span class="wx"><span class="emoji">${WX_EMOJI(d.code)}</span>${l} <b>${d.hi}°F / ${Math.round((d.hi-32)*5/9)}°C</b><span class="pop">💧${d.pop}%</span></span>`;
   let hint="";
   const rs=isRainy(WX.sat), ru=isRainy(WX.sun);
-  if(rs&&ru) hint="Wet weekend ahead: indoor picks are sorted first below.";
-  else if(rs) hint="Saturday looks wet; save the outdoor stuff for Sunday.";
-  else if(ru) hint="Sunday looks wet; get outside on Saturday.";
+  if(rs&&ru) hint="Wet weekend ahead.";
+  else if(rs) hint="Saturday looks wet.";
+  else if(ru) hint="Sunday looks wet.";
   box.innerHTML=chipw("Sat",WX.sat)+chipw("Sun",WX.sun)+(hint?`<span class="wxhint">${hint}</span>`:"");
   box.style.display="flex";
 }
@@ -827,27 +860,125 @@ function visitLabel(id){
   return "Went "+w+" weeks ago";
 }
 
-/* ===================== weekly pick ===================== */
-function weekIndex(d=new Date()){
-  return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/(7*DAY));
+/* ===================== three picks =====================
+   weekly.json: picksFor = the Saturday they are for (YYYY-MM-DD), picks = 6 to 9 of
+   {key, role:"top"|"new"|"easy", emoji, title, when, times:{sat_am|sat_pm|sun_am|sun_pm:[start,end]}, place, address, price, why, watch, url, placeId}
+   key stays the same from week to week, so "not for us" and "tired of it" keep working. */
+const SLOTS=[["sat_am","Sat","morning"],["sat_pm","Sat","afternoon"],["sun_am","Sun","morning"],["sun_pm","Sun","afternoon"]];
+const ROLE_LABEL={top:"Go here",new:"Somewhere new",easy:"Easy one"};
+let NO={};            // pick key or "place:"+id -> {why:"no"|"tired", t:title}
+let FREE={wk:"",off:[]};
+let GOING={wk:"",key:""};
+let undoNo=null, toastTimer=0;
+const isoDay=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+const wkKey=()=>isoDay(weekendSatSun().sat);
+const h=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const offSlots=()=>FREE.wk===wkKey()?FREE.off:[];
+const goingKey=()=>GOING.wk===wkKey()?GOING.key:"";
+function slotOver(k){
+  const {sat,sun}=weekendSatSun(), d=new Date(k.startsWith("sat")?sat:sun);
+  d.setHours(k.endsWith("am")?12:20,0,0,0);
+  return Date.now()>d.getTime();
 }
-function seededShuffle(arr,seed){
-  const a=arr.slice();let s=seed;
-  const rnd=()=>{s=(s*1664525+1013904223)%4294967296;return s/4294967296};
-  for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}
-  return a;
+const isHidden=p=>!!(NO[p.key]||(p.placeId&&NO["place:"+p.placeId]));
+function weekPicks(){ return WEEKLY&&WEEKLY.picksFor===wkKey()?(WEEKLY.picks||[]):[]; }
+function fits(p){ return !!goodSlot(p); }
+function goodSlot(p){ const t=p.times||{}; return SLOTS.map(x=>x[0]).find(k=>t[k]&&!offSlots().includes(k)&&!slotOver(k)); }
+function chooseThree(){
+  const pool=weekPicks().filter(p=>!isHidden(p)&&fits(p)), out=[null,null,null], used=new Set();
+  ["top","new","easy"].forEach((r,i)=>{const p=pool.find(x=>x.role===r&&!used.has(x.key)); if(p){out[i]=p;used.add(p.key);}});
+  for(let i=0;i<3;i++) if(!out[i]){const p=pool.find(x=>!used.has(x.key)); if(p){out[i]=p;used.add(p.key);}}
+  return out.filter(Boolean);
 }
-function pickForWeek(offset=0){
-  const season=currentSeason();
-  const pool=PLACES.filter(p=>p.seasons.includes(season)&&(!p.event||nextOccurrence(p.event)));
-  if(!pool.length) return null;
-  const order=seededShuffle(pool,20260101);
-  const start=weekIndex()+offset;
-  for(let i=0;i<order.length;i++){                 // skip anywhere you've been lately
-    const p=order[((start+i)%order.length+order.length)%order.length];
-    if(!wentRecently(p.id)) return p;
+function p3Card(p,i,going,swapped){
+  const role=going?"You are going":i===0?ROLE_LABEL.top:p.role==="top"?"Also worth it":ROLE_LABEL[p.role]||"Also worth it";
+  const map=`https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.address||p.place)}`;
+  return `<article class="p3 ${i===0?"lead3":""} ${swapped?"swap":""}" data-key="${h(p.key)}">
+    <div class="top"><div><span class="role">${role}</span><h2>${h(p.title)}</h2></div><span class="em" aria-hidden="true">${h(p.emoji)}</span></div>
+    <p class="when">${h(p.when)}</p>
+    <p class="where">${h([p.place,p.price].filter(Boolean).join(" · "))}</p>
+    <p class="why">${h(p.why)}</p>
+    ${p.watch?`<p class="watch">${h(p.watch)}</p>`:""}
+    <div class="links"><a href="${h(p.url)}" target="_blank" rel="noopener">Details</a><a href="${h(map)}" target="_blank" rel="noopener">Drive time now</a></div>
+    ${going?`<div class="acts two"><button class="go" data-act="cal">Add to calendar</button><button data-act="share">Share</button><button data-act="undo">Change</button></div>`
+    :`<div class="acts"><button class="go" data-act="go">We're going</button><button data-act="no">Not for us</button><button data-act="tired">Tired of it</button></div>`}
+  </article>`;
+}
+let lastShown=[];
+function renderFree(){
+  const off=offSlots();
+  freeChips.innerHTML=SLOTS.map(([k,d,t])=>`<button class="chip" data-slot="${k}" aria-pressed="${!off.includes(k)}">${d}<br>${t}</button>`).join("");
+  freeChips.querySelectorAll("button").forEach(b=>b.onclick=async()=>{
+    const k=b.dataset.slot, o=new Set(offSlots());
+    o.has(k)?o.delete(k):o.add(k);
+    FREE={wk:wkKey(),off:[...o]};
+    await store.set("wf.free",JSON.stringify(FREE));
+    renderThree();
+    freeChips.querySelector(`[data-slot="${k}"]`).focus({preventScroll:true});
+  });
+}
+function renderThree(){
+  renderFree();renderHiddenRow();
+  const all=weekPicks(), g=all.find(p=>p.key===goingKey());
+  document.querySelector(".free").style.display=g?"none":"block";
+  if(g){ three.innerHTML=p3Card(g,0,true,false); lastShown=[g.key]; wireThree(); return; }
+  const list=chooseThree();
+  if(!list.length){
+    const away=offSlots().length===4;
+    const msg=!WEEKLY?"<b>Loading this week's picks.</b>"
+      :away?"<b>Nothing to plan this weekend.</b><br>Tap a time above if that changes."
+      :!all.length?"<b>New picks arrive on Monday morning.</b><br>All the places are still under Explore."
+      :"<b>That was everything worth showing for these times.</b><br>Free up another time above, or look through all the places.";
+    three.innerHTML=`<div class="none3">${msg}${WEEKLY&&!away?'<br><button class="btn" id="goExplore">Explore all</button>':""}</div>`;
+    const x=document.getElementById("goExplore"); if(x) x.onclick=()=>showTab("explore");
+    lastShown=[]; return;
   }
-  return order[((start%order.length)+order.length)%order.length];
+  three.innerHTML=list.map((p,i)=>p3Card(p,i,false,lastShown.length&&!lastShown.includes(p.key))).join("");
+  lastShown=list.map(p=>p.key);
+  wireThree();
+}
+function wireThree(){
+  three.querySelectorAll("[data-act]").forEach(b=>b.onclick=async()=>{
+    const key=b.closest(".p3").dataset.key, p=weekPicks().find(x=>x.key===key), act=b.dataset.act;
+    if(!p) return;
+    if(act==="cal") return pickIcs(p);
+    if(act==="share") return shareEvent({title:p.title,day:"",time:p.when,place:p.place,note:p.price,desc:p.why,url:p.url});
+    if(act==="go"||act==="undo"){
+      GOING={wk:wkKey(),key:act==="go"?key:""};
+      await store.set("wf.going",JSON.stringify(GOING));
+      renderThree(); window.scrollTo({top:0,behavior:"smooth"}); return;
+    }
+    const id=act==="tired"&&p.placeId?"place:"+p.placeId:p.key;
+    NO[id]={why:act,t:p.title}; undoNo=id;
+    await store.set("wf.no",JSON.stringify(NO));
+    renderThree();render();
+    toast(act==="tired"?"Won't suggest it again.":"Gone. Here is another one.");
+  });
+}
+function toast(m){
+  const t=document.getElementById("toast");
+  document.getElementById("toastMsg").textContent=chooseThree().length<3&&m.startsWith("Gone")?"Won't suggest it again.":m;
+  t.style.display="flex"; clearTimeout(toastTimer); toastTimer=setTimeout(()=>{t.style.display="none";},6000);
+}
+document.getElementById("toastUndo").onclick=async()=>{
+  if(undoNo) delete NO[undoNo]; undoNo=null;
+  await store.set("wf.no",JSON.stringify(NO));
+  document.getElementById("toast").style.display="none"; renderThree();render();
+};
+function renderHiddenRow(){
+  const n=Object.keys(NO).length, el=document.getElementById("hiddenRow");
+  el.innerHTML=n?`${n} hidden: ${Object.values(NO).map(x=>h(x.t)).join(", ")}. <button id="unhide">Bring back</button>`:"";
+  if(n) document.getElementById("unhide").onclick=async()=>{NO={};await store.set("wf.no","{}");renderThree();render();};
+}
+function pickIcs(p){
+  const [start,end]=p.times[goodSlot(p)||Object.keys(p.times)[0]];
+  const esc=t=>String(t||"").replace(/([,;\\])/g,"\\$1").replace(/\n/g,"\\n"), z=t=>t.replace(/[-:]/g,"").slice(0,13)+"00";
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//WeekendFinder//EN","BEGIN:VEVENT",`UID:wf-${p.key}-${wkKey()}@weekend-finder`,
+    `DTSTART:${z(start)}`,`DTEND:${z(end)}`,`SUMMARY:${esc(p.title)}`,`LOCATION:${esc(p.address||p.place)}`,
+    `DESCRIPTION:${esc([p.when,p.price,p.watch,p.url].filter(Boolean).join("\n"))}`,"END:VEVENT","END:VCALENDAR",""].join("\r\n");
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([ics],{type:"text/calendar"})); a.download="weekend.ics";
+  document.body.appendChild(a);a.click();a.remove();
 }
 
 /* ===================== filters ===================== */
@@ -865,6 +996,7 @@ const state={prices:new Set(),drive:null,cats:new Set(),hideRecent:false,loved:n
 
 function matches(p){
   if(state.only) return p.id===state.only;
+  if(NO["place:"+p.id]) return false;                      // tired of it
   if(p.event&&!nextOccurrence(p.event)) return false;      // out of season, hide
   if(state.prices.size){
     const ok=[...state.prices].some(k=>
@@ -903,34 +1035,10 @@ function renderHero(){
   document.documentElement.style.setProperty("--hero-a",c.a);
   document.documentElement.style.setProperty("--hero-b",c.b);
   eyebrow.textContent=c.eyebrow+" · Princeton Junction";
-  headline.textContent=c.head;
-  herosub.textContent=c.sub;
-  bookNow.innerHTML=BOOK_NOW.map(b=>`<li><a href="${b.u}" target="_blank" rel="noopener">${b.t}</a> — ${b.n}</li>`).join("");
+  headline.textContent="Three picks, not thirty";
+  herosub.textContent=upcomingWeekendLabel()+". Choose one and you are done.";
+  bookNow.innerHTML=BOOK_NOW.map(b=>`<li><a href="${b.u}" target="_blank" rel="noopener">${b.t}</a>: ${b.n}</li>`).join("");
   dealStamp.textContent=dealStampText();
-}
-
-function renderPick(){
-  const p=pickForWeek();
-  let next=null;
-  for(let o=1;o<12&&!next;o++){const n=pickForWeek(o);if(n&&p&&n.id!==p.id)next=n;}
-  if(!p){pick.innerHTML="";return}
-  pick.innerHTML=`
-    <span class="pick-tag">This week's pick</span>
-    <h2>${p.name}</h2>
-    <p class="why">${ovBlurb(p)}</p>
-    <div class="pick-meta"><span>${p.drive} min drive</span><span>${p.meta}</span></div>
-    ${passBox(p)}${dealBox(p)}
-    <div class="card-foot" style="border:0;padding:0;margin-top:12px">
-      <a class="site" href="${p.url}" target="_blank" rel="noopener">Let's go ›</a>
-      <button class="icon" data-shareplace="${p.id}" title="Share" aria-label="Share ${p.name}">⤴</button>
-      <button class="icon went" data-went="${p.id}" aria-pressed="${!!VISITS[p.id]}">${visitLabel(p.id)}</button>
-      <button class="btn ghost" id="pickShow">Show only this</button>
-    </div>
-    <p class="pick-next">Rotates every Monday and skips anywhere you've been in the last ${RECENT_WEEKS} weeks. Up next: ${next?next.name:"—"}.</p>`;
-  wireVisits(pick);wireShares(pick);
-  document.getElementById("pickShow").onclick=()=>{
-    state.only=state.only===p.id?null:p.id;render();showTab("explore");
-  };
 }
 
 function renderLocal(){
@@ -990,7 +1098,7 @@ function wireVisits(root){
     if(VISITS[id]) delete VISITS[id];
     else VISITS[id]=new Date().toISOString().slice(0,10);
     await store.set("wf.visits",JSON.stringify(VISITS));
-    renderPick();renderGrid();
+    renderGrid();
   });
 }
 
@@ -1187,8 +1295,11 @@ window.addEventListener("pageshow",e=>{if(e.persisted){refreshWeekly(false);refr
     const v=await store.get("wf.visits");if(v) VISITS=JSON.parse(v);
     const l=await store.get("wf.loved");if(l) state.loved=new Set(JSON.parse(l));
     const pl=await store.get("wf.plan");if(pl) plan=JSON.parse(pl)||{};
+    const no=await store.get("wf.no");if(no) NO=JSON.parse(no)||{};
+    const fr=await store.get("wf.free");if(fr) FREE=JSON.parse(fr)||FREE;
+    const go=await store.get("wf.going");if(go) GOING=JSON.parse(go)||GOING;
   }catch(e){}
-  renderPick();renderLocal();render();renderPlanBar();
+  renderThree();renderLocal();render();renderPlanBar();
   refreshWeekly(false);
   refreshWeather();
   if("serviceWorker" in navigator){

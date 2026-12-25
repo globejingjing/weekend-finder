@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T09:06:10Z",
-  "app": 8,
+  "updated": "2026-12-25T03:50:00Z",
+  "app": 9,
   "notices": [
     {
       "style": "alert",
@@ -105,5 +105,170 @@
       "desc": "A 1.5 mile drive-thru route with over 2 million lights through the construction-themed park."
     }
   ],
-  "extraPlaces": []
+  "extraPlaces": [],
+  "picksFor": "2026-12-26",
+  "picks": [
+    {
+      "key": "trenton-250",
+      "role": "top",
+      "emoji": "🥁",
+      "title": "Battle of Trenton, 250 years to the day",
+      "when": "Saturday 3 pm, drones at about 6 pm",
+      "place": "Mill Hill Park, Trenton",
+      "address": "Mill Hill Park, Front St and Broad St, Trenton, NJ",
+      "price": "Free",
+      "why": "More than 600 reenactors are expected. Torches, cookies and warm drinks from 4 pm, then a drone show. No sitting still.",
+      "watch": "Muskets are loud, so bring ear protection for the younger one. Park at the Broad Street or Lafayette Street garage.",
+      "url": "https://patriotsweek.com/",
+      "times": {
+        "sat_pm": [
+          "2026-12-26T15:00",
+          "2026-12-26T18:30"
+        ]
+      }
+    },
+    {
+      "key": "frozen-walnut",
+      "role": "new",
+      "emoji": "❄️",
+      "title": "Frozen, the Broadway musical",
+      "when": "Saturday or Sunday, 2 pm or 7 pm",
+      "place": "Walnut Street Theatre, Philadelphia",
+      "address": "825 Walnut Street, Philadelphia, PA 19107",
+      "price": "Resale was from $135 on Dec 13",
+      "why": "Elsa live on stage. The run ends January 3.",
+      "watch": "Disney suggests ages 6 and up. It runs 2 hours 20 minutes. Check the theatre first, resale costs more.",
+      "url": "https://www.walnutstreettheatre.org/season/show/disneys-frozen-the-broadway-musical",
+      "times": {
+        "sat_pm": [
+          "2026-12-26T19:00",
+          "2026-12-26T21:20"
+        ],
+        "sun_pm": [
+          "2026-12-27T14:00",
+          "2026-12-27T16:20"
+        ]
+      }
+    },
+    {
+      "key": "silent-night-hike",
+      "role": "easy",
+      "emoji": "🌙",
+      "title": "Night hike in the marsh",
+      "when": "Saturday 4 to 6 pm",
+      "place": "Tulpehaking Nature Center, Hamilton",
+      "address": "157 Westcott Avenue, Hamilton, NJ 08610",
+      "price": "",
+      "why": "Walk the marsh as it gets dark and look for night animals and winter stars.",
+      "watch": "You have to register. The page we read did not show how many spots are left.",
+      "url": "https://abbottmarshlands.org/event/silent-night-hike/",
+      "times": {
+        "sat_pm": [
+          "2026-12-26T16:00",
+          "2026-12-26T18:00"
+        ]
+      }
+    },
+    {
+      "key": "disney-on-ice",
+      "role": "new",
+      "emoji": "⛸️",
+      "title": "Disney On Ice: Spotlight Magic",
+      "when": "Saturday or Sunday, 11 am, 3 pm or 7 pm",
+      "place": "Xfinity Mobile Arena, Philadelphia",
+      "address": "3601 South Broad Street, Philadelphia, PA 19148",
+      "price": "Resale was from $33 in November",
+      "why": "This year's new show, in town only through January 3.",
+      "watch": "Better for little ones than for a 10-year-old.",
+      "url": "https://www.axs.com/events/1579092/disney-on-ice-spotlight-magic-tickets",
+      "times": {
+        "sat_am": [
+          "2026-12-26T11:00",
+          "2026-12-26T13:00"
+        ],
+        "sat_pm": [
+          "2026-12-26T15:00",
+          "2026-12-26T17:00"
+        ],
+        "sun_am": [
+          "2026-12-27T11:00",
+          "2026-12-27T13:00"
+        ],
+        "sun_pm": [
+          "2026-12-27T15:00",
+          "2026-12-27T17:00"
+        ]
+      }
+    },
+    {
+      "key": "arden-oz",
+      "role": "new",
+      "emoji": "🌪️",
+      "title": "The Wonderful Wizard of Oz",
+      "when": "Saturday or Sunday, noon or 4 pm",
+      "place": "Arden Theatre, Philadelphia",
+      "address": "40 N 2nd Street, Philadelphia, PA 19106",
+      "price": "",
+      "why": "A brand new version made for children, for ages 5 and up, so both can follow it.",
+      "watch": "Ends January 3.",
+      "url": "https://www.visitphilly.com/articles/philadelphia/top-things-to-do-in-philadelphia-in-december/",
+      "times": {
+        "sat_pm": [
+          "2026-12-26T16:00",
+          "2026-12-26T18:00"
+        ],
+        "sun_pm": [
+          "2026-12-27T16:00",
+          "2026-12-27T18:00"
+        ]
+      }
+    },
+    {
+      "key": "pafa-holiday-week",
+      "role": "easy",
+      "emoji": "🎨",
+      "title": "Holiday art studio at PAFA",
+      "when": "Saturday or Sunday, 10 am to 3 pm",
+      "place": "PAFA, Philadelphia",
+      "address": "128 N Broad Street, Philadelphia, PA 19102",
+      "price": "",
+      "why": "A different art project every day, then a live concert at 2 pm. Drop in when you like.",
+      "watch": "Sunday's concert is a violinist from the Curtis Institute.",
+      "url": "https://www.pafa.org/events/holiday-week-december-27-122726",
+      "placeId": "pafa",
+      "times": {
+        "sat_am": [
+          "2026-12-26T10:00",
+          "2026-12-26T12:00"
+        ],
+        "sun_am": [
+          "2026-12-27T10:00",
+          "2026-12-27T12:00"
+        ],
+        "sun_pm": [
+          "2026-12-27T13:00",
+          "2026-12-27T15:00"
+        ]
+      }
+    },
+    {
+      "key": "nj-state-museum-crafts",
+      "role": "easy",
+      "emoji": "✂️",
+      "title": "Free crafts at the State Museum",
+      "when": "Saturday 12 to 3 pm",
+      "place": "New Jersey State Museum, Trenton",
+      "address": "205 West State Street, Trenton, NJ 08608",
+      "price": "Free",
+      "why": "A different craft each day of the break, and close to the 3 pm battle.",
+      "watch": "",
+      "url": "https://mommypoppins.com/new-jersey-kids/weekend-events/christmas-weekend-things-to-do-in-nj-santa-arrivals-kwanzaa-festival",
+      "times": {
+        "sat_pm": [
+          "2026-12-26T12:00",
+          "2026-12-26T15:00"
+        ]
+      }
+    }
+  ]
 }
