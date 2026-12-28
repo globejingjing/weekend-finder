@@ -1,44 +1,40 @@
 {
-  "updated": "2026-12-25T03:50:00Z",
+  "updated": "2026-12-28T11:48:29Z",
   "app": 9,
   "notices": [
     {
       "style": "alert",
-      "html": "<b>The Polar Express in Phillipsburg wrapped up its 2026 season last weekend</b> (final ride was Dec 20). It won't run again until next winter. Delaware River Railroad Excursions, 877trainride.com."
+      "html": "<b>Last weekend for several holiday things.</b> Winter Fest at Liberty Science Center and the Magic of Lights drive-through in Holmdel both end Sunday, January 3."
     },
     {
       "style": "alert",
-      "html": "<b>Pick-your-own is still done for the season</b> at all six farms we track, and this is a quiet week for farm visits generally, right between Christmas and New Year's. Hours can be unpredictable this week, so call ahead before you drive out to any of them."
+      "html": "<b>Johnson's Corner Farm is closed for the season</b> and reopens March 12, 2027. There is no fruit to pick at any of our six farms in January. Battleview's country store lists winter hours of 9am to 5pm, closed Tuesdays."
     }
   ],
   "blurbs": {
-    "terhune": "This weekend: Terhune's holiday tree lot and Winter Wonderland weekends have typically wrapped up by Christmas Eve in past years, so by now the farmyard is likely back to just the regular farm store for cider, baked goods, and groceries. We couldn't confirm 2026 specifics for this particular weekend. Call 609-924-2310 or check terhuneorchards.com before you drive out.",
-    "leeturkey": "This weekend: no pick-your-own this time of year, and we found nothing suggesting anything special is happening at the farm stand over the week between Christmas and New Year's. Call 609-448-0629 to confirm today's hours and what's in stock before heading over.",
-    "vonthun": "This weekend: the fall festival, corn maze, and any Christmas trees are almost certainly wrapped up or picked over this close to Christmas. Call 732-329-8656 to check what's left and today's hours.",
-    "emerys": "This weekend: berry picking and fall activities are done for the season, and holiday-week hours can be unpredictable. Call 609-758-8514 or check emerysfarm.com to confirm whether the farm is even open before you drive out.",
-    "battleview": "This weekend: the Country Store has run 9am to 5pm daily except Tuesdays in past seasons, with cider donuts, but holiday-week hours can differ and we found no sign of Christmas trees there this season. Call 732-462-0756 to confirm today's hours.",
-    "johnsons": "This weekend: Johnson's light show hayride and tree sales have historically run only through about Dec 23, so this year's display is probably over by now. Call 609-654-8643 or check johnsonsfarm.com to see if anything holiday-related is still going."
+    "terhune": "This weekend: the farm store is open all year except Christmas and New Year's Day, with cider, pies, baked goods and produce. The farm's own page gives weekend hours of 9am to 5pm in one spot and 9am to 6pm in another, so plan to arrive before 5. The winery is open Saturday and Sunday, 12 to 5pm. No apple picking now.",
+    "leeturkey": "This weekend: no fruit picking in January. We could not read the farm's winter hours this week, so call 609-448-0629 before heading over.",
+    "vonthun": "This weekend: no fruit picking in January. We could not read the farm's winter hours this week, so call 732-329-8656 before heading over.",
+    "emerys": "This weekend: no berry picking in January. We could not read the farm's winter hours this week, so call 609-758-8514 before you drive out.",
+    "battleview": "This weekend: the Country Store is open all year. Winter hours are 9am to 5pm daily, closed Tuesdays, with cider donuts, home-baked pies and fresh cider in season. No picking now. Call 732-462-0756 to be sure about the holiday weekend.",
+    "johnsons": "This weekend: closed. The farm says it is closed for the season and will reopen on March 12, 2027."
   },
   "deals": {
     "sixflags": [
       {
-        "label": "Online military discount tickets from about $35 (gate price around $90), ID.me verification required",
-        "url": "https://www.sixflags.com/greatadventure/military-discounts"
+        "label": "Groupon holiday sale, single day tickets from $35.50. Check the park calendar for open days first",
+        "url": "https://www.groupon.com/deals/gl-six-flags-great-adventure-6"
       }
     ],
     "iplay": [
       {
-        "label": "Unlimited ride band plus $5 game card, from $27.99, valid Saturday and Sunday",
-        "url": "https://www.groupon.com/deals/iplay-america-2-10"
-      },
-      {
-        "label": "Browse all current iPlay America Groupon offers",
-        "url": "https://www.groupon.com/biz/west-freehold-nj/iplay-america-stonehurst-east"
+        "label": "Groupon rides and arcade deal, $52.89, down from $66",
+        "url": "https://www.groupon.com/deals/iplay-america-4-12"
       }
     ],
     "sesame": [
       {
-        "label": "Groupon tickets from about $51.54, up to 57% off",
+        "label": "Groupon holiday sale, tickets from $38.65",
         "url": "https://www.groupon.com/deals/gl-sesame-place-1-1"
       }
     ],
@@ -52,78 +48,215 @@
     "buckstubing": [],
     "lsc": [
       {
-        "label": "Groupon admission around $26, down from $32 (about 19% off)",
+        "label": "Groupon admission $26, down from $32",
         "url": "https://www.groupon.com/deals/liberty-science-center-13"
       }
     ],
     "diggerland": []
   },
-  "dealsChecked": "Dec 14, 2026",
+  "dealsChecked": "Dec 28, 2026",
   "events": [
+    {
+      "day": "Saturday",
+      "title": "Open studio: printmaking",
+      "time": "12 to 3pm",
+      "place": "New Jersey State Museum, Trenton",
+      "drive": 20,
+      "url": "https://www.njkidsonline.com/events/131143/winter-break-drop-in-activities",
+      "note": "Free, just drop in. Last day of the museum's winter break crafts.",
+      "emoji": "🖨️",
+      "desc": "Make your own prints in the museum's Imagination Studio."
+    },
+    {
+      "day": "Saturday",
+      "title": "It's a New Year! Hike",
+      "time": "2 to 4pm",
+      "place": "Mercer County Park Marina, West Windsor",
+      "drive": 10,
+      "url": "https://www.onnj.com/tulpehaking-nature-center-winter-programs/",
+      "note": "Free, but you have to register. Call 609-888-3218. No age guidance was listed.",
+      "emoji": "🥾",
+      "desc": "A guided walk with the county's nature team to start the year."
+    },
+    {
+      "day": "Sunday",
+      "title": "Three Kings Day",
+      "time": "3pm",
+      "place": "Kimmel Center, Philadelphia",
+      "drive": 55,
+      "url": "https://www.ensembleartsphilly.org/tickets-and-events/free-events/three-kings",
+      "note": "Free, reservations encouraged.",
+      "emoji": "👑",
+      "desc": "Children write letters to the Three Kings, break piñatas and try sweet bread and Mexican chocolate."
+    },
+    {
+      "day": "Sat and Sun",
+      "title": "Magic of Lights",
+      "time": "Sat 5 to 11pm, Sun 5 to 10pm",
+      "place": "PNC Bank Arts Center, Holmdel",
+      "drive": 45,
+      "url": "https://countybrief.com/nj/monmouth/story/5-holiday-light-displays-to-see-in-monmouth-county-this-season/",
+      "note": "Ends Sunday. One price per vehicle.",
+      "emoji": "🚗",
+      "desc": "Holiday lights you see from your warm car."
+    },
+    {
+      "day": "Sat and Sun",
+      "title": "Winter Fest, last weekend",
+      "time": "check lsc.org for hours",
+      "place": "Liberty Science Center, Jersey City",
+      "drive": 60,
+      "url": "https://lsc.org/explore/exhibitions/winter-fest",
+      "note": "Ends January 3. We could not confirm this weekend's opening hours, so check before you go.",
+      "emoji": "🧦",
+      "desc": "A sock skating rink, a curling lane and a Thomas & Friends exhibit."
+    },
     {
       "day": "Sat and Sun",
       "title": "Festival of Trees",
-      "time": "10am to 4pm, Wed to Sun",
+      "time": "10am to 4pm",
       "place": "Morven Museum & Garden, Princeton",
       "drive": 10,
-      "url": "https://morven.org/fy26/festivaloftrees",
-      "note": "Confirmed running through Jan 10, 2027. Included with regular admission, around $15 for adults. Call 609-924-8144 to confirm child pricing and today's hours, since the museum may be on adjusted hours this holiday week.",
+      "url": "https://www.njkidsonline.com/events/130931/festival-of-trees-at-morven-museum--garden",
+      "note": "Through January 10. Better for looking than for touching.",
       "emoji": "🎄",
-      "desc": "Dozens of uniquely decorated Christmas trees fill the historic mansion for its annual holiday display."
-    },
-    {
-      "day": "Sat and Sun",
-      "title": "A Christmas Carol",
-      "time": "check mccarter.org for today's showtime",
-      "place": "McCarter Theatre, Princeton",
-      "drive": 15,
-      "url": "https://www.mccarter.org/achristmascarol",
-      "note": "Likely the final weekend of this year's run. Tickets have run $40 to $90 or more and this show tends to sell out, so buy ahead and call 609-258-2787 to confirm today's exact times.",
-      "emoji": "🎭",
-      "desc": "McCarter's annual staging of the Dickens classic, well suited to kids 8 to 11."
-    },
-    {
-      "day": "Sat and Sun",
-      "title": "Winter Wonderland Workshop",
-      "time": "check palmersquare.com for today's hours",
-      "place": "11 Hulfish Street, Palmer Square, Princeton",
-      "drive": 10,
-      "url": "https://palmersquare.com/winter-wonderland-workshop",
-      "note": "Free drop-in holiday craft-making, described as running Friday evenings, Saturdays, and Sundays all through Christmas and the New Year. We couldn't confirm an exact weekend schedule, so call or check the site before you go.",
-      "emoji": "🎨",
-      "desc": "A free drop-in craft workshop in a storefront just off the Square, easy to pair with a walk around Palmer Square's holiday lights."
-    },
-    {
-      "day": "Sat and Sun",
-      "title": "Drive-Thru Holiday Light Show",
-      "time": "evenings, roughly 5:30 to 9:30pm, check diggerlandusa.com for exact hours",
-      "place": "Diggerland USA, West Berlin",
-      "drive": 70,
-      "url": "https://www.diggerlandusa.com/holiday-light-show/",
-      "note": "Running into early January, with sources pointing to a close around Jan 3. About $37.99 per carload online, more at the gate, so buy ahead. A longer drive, worth pairing with an early dinner.",
-      "emoji": "✨",
-      "desc": "A 1.5 mile drive-thru route with over 2 million lights through the construction-themed park."
+      "desc": "Decorated trees and mantels fill the historic house."
     }
   ],
   "extraPlaces": [],
-  "picksFor": "2026-12-26",
+  "picksFor": "2027-01-02",
   "picks": [
     {
-      "key": "trenton-250",
+      "key": "holland-ridge-winter-wonderland",
       "role": "top",
-      "emoji": "🥁",
-      "title": "Battle of Trenton, 250 years to the day",
-      "when": "Saturday 3 pm, drones at about 6 pm",
-      "place": "Mill Hill Park, Trenton",
-      "address": "Mill Hill Park, Front St and Broad St, Trenton, NJ",
-      "price": "Free",
-      "why": "More than 600 reenactors are expected. Torches, cookies and warm drinks from 4 pm, then a drone show. No sitting still.",
-      "watch": "Muskets are loud, so bring ear protection for the younger one. Park at the Broad Street or Lafayette Street garage.",
-      "url": "https://patriotsweek.com/",
+      "emoji": "🌷",
+      "title": "Glowing tulips and an igloo ball pit",
+      "when": "Saturday 5 to 10 pm, Sunday 5 to 9 pm",
+      "place": "Holland Ridge Farms, Cream Ridge",
+      "address": "108 Rues Road, Cream Ridge, NJ 08514",
+      "price": "$20 on weekends, ages 3 and up (as reported in November)",
+      "why": "More than 80,000 lit-up tulips, light-up seesaws and slides, and a 20-foot igloo ball pit. It ends January 10.",
+      "watch": "Mostly outdoors, cold and muddy in places, so wear boots. Buy tickets online first. We could not see how many are left.",
+      "url": "https://www.hollandridgefarms.com/pages/u-pick-tulips-winter-wonderland",
       "times": {
         "sat_pm": [
-          "2026-12-26T15:00",
-          "2026-12-26T18:30"
+          "2027-01-02T17:00",
+          "2027-01-02T22:00"
+        ],
+        "sun_pm": [
+          "2027-01-03T17:00",
+          "2027-01-03T21:00"
+        ]
+      }
+    },
+    {
+      "key": "jurassic-quest-edison",
+      "role": "new",
+      "emoji": "🦖",
+      "title": "Jurassic Quest dinosaurs",
+      "when": "Saturday 8 am to 8 pm, Sunday 9 am to 5 pm",
+      "place": "NJ Convention & Expo Center, Edison",
+      "address": "97 Sunfield Avenue, Edison, NJ 08837",
+      "price": "From $28 each before fees, $42 for kids with rides",
+      "why": "Life-size dinosaurs, fossil digs, raptor training and a brick building zone. In Edison only through Sunday.",
+      "watch": "Rides and bounce houses need the $42 ticket. You pick an entry time, and popular ones sell out.",
+      "url": "https://www.jurassicquest.com/events/L73SZK",
+      "times": {
+        "sat_am": [
+          "2027-01-02T10:00",
+          "2027-01-02T12:00"
+        ],
+        "sat_pm": [
+          "2027-01-02T12:00",
+          "2027-01-02T20:00"
+        ],
+        "sun_am": [
+          "2027-01-03T10:00",
+          "2027-01-03T12:00"
+        ],
+        "sun_pm": [
+          "2027-01-03T12:00",
+          "2027-01-03T17:00"
+        ]
+      }
+    },
+    {
+      "key": "three-kings-flamenco",
+      "role": "easy",
+      "emoji": "💃",
+      "title": "Three Kings Day flamenco",
+      "when": "Sunday, shows at 3 pm and 5 pm",
+      "place": "Arts Council of Princeton",
+      "address": "102 Witherspoon Street, Princeton, NJ 08542",
+      "price": "$10",
+      "why": "Live flamenco dancing with castanets, close to home, once a year.",
+      "watch": "It is a sit-down show with loud footwork. We could not see how many tickets are left.",
+      "url": "https://artscouncilofprinceton.org/event/three-kings-day-2027/",
+      "times": {
+        "sun_pm": [
+          "2027-01-03T15:00",
+          "2027-01-03T18:00"
+        ]
+      }
+    },
+    {
+      "key": "orion-laser-show",
+      "role": "easy",
+      "emoji": "🌌",
+      "title": "Orion laser show",
+      "when": "Saturday 4:15 to 5 pm",
+      "place": "New Jersey State Museum, Trenton",
+      "address": "205 West State Street, Trenton, NJ 08608",
+      "price": "",
+      "why": "The story of Orion the Hunter told with lasers. Come before 3 pm and make free prints in the museum studio first.",
+      "watch": "No price or age guidance was listed. Check with the museum before you go.",
+      "url": "https://www.njkidsonline.com/events/131144/laser-mythology-orion-the-hunter",
+      "times": {
+        "sat_pm": [
+          "2027-01-02T16:15",
+          "2027-01-02T17:00"
+        ]
+      }
+    },
+    {
+      "key": "barnes-family-sunday",
+      "role": "new",
+      "emoji": "🐉",
+      "title": "Dragon dance and puppets at the Barnes",
+      "when": "Sunday 10 am to 5 pm, puppets at 1, 2 and 3 pm",
+      "place": "Barnes Foundation, Philadelphia",
+      "address": "2025 Benjamin Franklin Parkway, Philadelphia, PA 19130",
+      "price": "Free",
+      "why": "This Sunday only: Chinese dragon dance, puppet shows, a scavenger hunt and art making until 4 pm.",
+      "watch": "You have to register. Booking opens Wednesday, December 30 at 10 am and space is limited.",
+      "url": "https://www.barnesfoundation.org/whats-on/peco-free-first-sunday-family-day-january-2027",
+      "times": {
+        "sun_am": [
+          "2027-01-03T10:00",
+          "2027-01-03T12:00"
+        ],
+        "sun_pm": [
+          "2027-01-03T12:00",
+          "2027-01-03T17:00"
+        ]
+      }
+    },
+    {
+      "key": "tulpehaking-stem-games",
+      "role": "easy",
+      "emoji": "🔬",
+      "title": "Free STEM games at the nature center",
+      "when": "Sunday 1:30 to 2:30 pm",
+      "place": "Tulpehaking Nature Center, Hamilton",
+      "address": "157 Westcott Avenue, Hamilton, NJ 08610",
+      "price": "Free",
+      "why": "Science you learn by playing, for the whole family. No sign-up, just walk in.",
+      "watch": "Only an hour, so add a short walk by the marsh.",
+      "url": "https://www.njkidsonline.com/events/131246/family-sundays-stem-games-at-tulpehaking-nature-center",
+      "times": {
+        "sun_pm": [
+          "2027-01-03T13:30",
+          "2027-01-03T14:30"
         ]
       }
     },
@@ -131,142 +264,18 @@
       "key": "frozen-walnut",
       "role": "new",
       "emoji": "❄️",
-      "title": "Frozen, the Broadway musical",
-      "when": "Saturday or Sunday, 2 pm or 7 pm",
+      "title": "Frozen on stage, final weekend",
+      "when": "Saturday 2 pm",
       "place": "Walnut Street Theatre, Philadelphia",
       "address": "825 Walnut Street, Philadelphia, PA 19107",
-      "price": "Resale was from $135 on Dec 13",
-      "why": "Elsa live on stage. The run ends January 3.",
-      "watch": "Disney suggests ages 6 and up. It runs 2 hours 20 minutes. Check the theatre first, resale costs more.",
-      "url": "https://www.walnutstreettheatre.org/season/show/disneys-frozen-the-broadway-musical",
+      "price": "Resale was from $178 for this show",
+      "why": "Last chance to see Elsa live here. The run closes Sunday.",
+      "watch": "Expensive, and about 2 hours 20 minutes long. Ask the theatre first, resale costs more.",
+      "url": "https://www.axs.com/events/1290984/disneys-frozen-the-musical-tickets",
       "times": {
         "sat_pm": [
-          "2026-12-26T19:00",
-          "2026-12-26T21:20"
-        ],
-        "sun_pm": [
-          "2026-12-27T14:00",
-          "2026-12-27T16:20"
-        ]
-      }
-    },
-    {
-      "key": "silent-night-hike",
-      "role": "easy",
-      "emoji": "🌙",
-      "title": "Night hike in the marsh",
-      "when": "Saturday 4 to 6 pm",
-      "place": "Tulpehaking Nature Center, Hamilton",
-      "address": "157 Westcott Avenue, Hamilton, NJ 08610",
-      "price": "",
-      "why": "Walk the marsh as it gets dark and look for night animals and winter stars.",
-      "watch": "You have to register. The page we read did not show how many spots are left.",
-      "url": "https://abbottmarshlands.org/event/silent-night-hike/",
-      "times": {
-        "sat_pm": [
-          "2026-12-26T16:00",
-          "2026-12-26T18:00"
-        ]
-      }
-    },
-    {
-      "key": "disney-on-ice",
-      "role": "new",
-      "emoji": "⛸️",
-      "title": "Disney On Ice: Spotlight Magic",
-      "when": "Saturday or Sunday, 11 am, 3 pm or 7 pm",
-      "place": "Xfinity Mobile Arena, Philadelphia",
-      "address": "3601 South Broad Street, Philadelphia, PA 19148",
-      "price": "Resale was from $33 in November",
-      "why": "This year's new show, in town only through January 3.",
-      "watch": "Better for little ones than for a 10-year-old.",
-      "url": "https://www.axs.com/events/1579092/disney-on-ice-spotlight-magic-tickets",
-      "times": {
-        "sat_am": [
-          "2026-12-26T11:00",
-          "2026-12-26T13:00"
-        ],
-        "sat_pm": [
-          "2026-12-26T15:00",
-          "2026-12-26T17:00"
-        ],
-        "sun_am": [
-          "2026-12-27T11:00",
-          "2026-12-27T13:00"
-        ],
-        "sun_pm": [
-          "2026-12-27T15:00",
-          "2026-12-27T17:00"
-        ]
-      }
-    },
-    {
-      "key": "arden-oz",
-      "role": "new",
-      "emoji": "🌪️",
-      "title": "The Wonderful Wizard of Oz",
-      "when": "Saturday or Sunday, noon or 4 pm",
-      "place": "Arden Theatre, Philadelphia",
-      "address": "40 N 2nd Street, Philadelphia, PA 19106",
-      "price": "",
-      "why": "A brand new version made for children, for ages 5 and up, so both can follow it.",
-      "watch": "Ends January 3.",
-      "url": "https://www.visitphilly.com/articles/philadelphia/top-things-to-do-in-philadelphia-in-december/",
-      "times": {
-        "sat_pm": [
-          "2026-12-26T16:00",
-          "2026-12-26T18:00"
-        ],
-        "sun_pm": [
-          "2026-12-27T16:00",
-          "2026-12-27T18:00"
-        ]
-      }
-    },
-    {
-      "key": "pafa-holiday-week",
-      "role": "easy",
-      "emoji": "🎨",
-      "title": "Holiday art studio at PAFA",
-      "when": "Saturday or Sunday, 10 am to 3 pm",
-      "place": "PAFA, Philadelphia",
-      "address": "128 N Broad Street, Philadelphia, PA 19102",
-      "price": "",
-      "why": "A different art project every day, then a live concert at 2 pm. Drop in when you like.",
-      "watch": "Sunday's concert is a violinist from the Curtis Institute.",
-      "url": "https://www.pafa.org/events/holiday-week-december-27-122726",
-      "placeId": "pafa",
-      "times": {
-        "sat_am": [
-          "2026-12-26T10:00",
-          "2026-12-26T12:00"
-        ],
-        "sun_am": [
-          "2026-12-27T10:00",
-          "2026-12-27T12:00"
-        ],
-        "sun_pm": [
-          "2026-12-27T13:00",
-          "2026-12-27T15:00"
-        ]
-      }
-    },
-    {
-      "key": "nj-state-museum-crafts",
-      "role": "easy",
-      "emoji": "✂️",
-      "title": "Free crafts at the State Museum",
-      "when": "Saturday 12 to 3 pm",
-      "place": "New Jersey State Museum, Trenton",
-      "address": "205 West State Street, Trenton, NJ 08608",
-      "price": "Free",
-      "why": "A different craft each day of the break, and close to the 3 pm battle.",
-      "watch": "",
-      "url": "https://mommypoppins.com/new-jersey-kids/weekend-events/christmas-weekend-things-to-do-in-nj-santa-arrivals-kwanzaa-festival",
-      "times": {
-        "sat_pm": [
-          "2026-12-26T12:00",
-          "2026-12-26T15:00"
+          "2027-01-02T14:00",
+          "2027-01-02T16:20"
         ]
       }
     }
